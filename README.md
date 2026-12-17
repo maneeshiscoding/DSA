@@ -1,65 +1,63 @@
-
 # 💻 Data Structures & Algorithms
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Language-C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
-  <img src="https://img.shields.io/badge/Focus-Problem%20Solving-8957E5?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Status-Continuously%20Learning-2EA44F?style=for-the-badge" />
-</p>
+A collection of my Data Structures and Algorithms practice, problem-solving approaches, and coding solutions primarily using **C++**.
 
-Welcome to my **Data Structures and Algorithms** repository!
+This repository documents my continuous learning journey, covering fundamental concepts, algorithmic techniques, and advanced problem-solving patterns.
 
-This repository contains my solutions to various DSA problems implemented in **C++**. It documents my problem-solving journey, learning progress, and understanding of fundamental and advanced algorithms.
+## 📂 Repository Structure
 
-## 🎯 Objectives
+Solutions are organized year-wise to track learning progress and maintain a structured collection of problems.
 
-- Strengthen problem-solving and analytical skills.
-- Understand core data structures and algorithms.
-- Practice writing optimized and maintainable C++ code.
-- Improve time and space complexity analysis.
-- Prepare for technical interviews and product-based engineering roles.
-
-## 📚 Topics Covered
-
-| Topic | Description |
+| Directory | Description |
 |---|---|
-| Arrays | Array manipulation and problem solving |
-| Strings | String operations and algorithms |
-| Searching | Linear and Binary Search |
-| Sorting | Common sorting algorithms |
-| Recursion | Recursive problem solving |
-| Backtracking | Exploring possible solutions |
-| Linked Lists | Singly and doubly linked lists |
-| Stacks & Queues | Linear data structures |
-| Binary Trees & BST | Tree traversal and operations |
-| Heaps | Priority queues and heap operations |
-| Graphs | Graph traversal and algorithms |
-| Dynamic Programming | Optimization using subproblems |
-| Bit Manipulation | Bitwise operations and techniques |
+| `dsa-2025/` | DSA practice and problem solutions from 2025 |
+| `dsa-2026/` | DSA practice and problem solutions from 2026 |
 
-## 🛠️ Language & Tools
+## 🧠 Topics Covered
 
-- **Language:** C++
-- **IDE:** VS Code
-- **Version Control:** Git & GitHub
-- **Problem Solving:** LeetCode and other coding platforms
+Topics explored and practiced in this repository:
 
-## 📈 My Approach
+- **Arrays & Strings**
+- **Searching & Binary Search**
+- **Sorting Algorithms**
+- **Recursion & Backtracking**
+- **Two Pointers & Sliding Window**
+- **Matrix Problems**
+- **Bit Manipulation**
+- **Linked Lists**
+- **Stacks & Queues**
+- **Trees & Binary Search Trees**
+- **Graphs**
+- **Greedy Algorithms**
+- **Dynamic Programming**
 
-For each problem, I focus on:
+*This list evolves as I explore new concepts and problem-solving techniques.*
 
-1. Understanding the problem and constraints.
-2. Developing a brute-force solution.
-3. Identifying optimization opportunities.
-4. Analyzing time and space complexity.
-5. Implementing an optimized solution.
+## 🛠️ Languages & Tools
 
-## 🚀 Progress
+- **Primary Language:** C++
+- **Other Languages:** Java, PHP, JavaScript
+- **Core Concepts:** Data Structures, Algorithms, Problem Solving
+- **Tools:** Git, GitHub
 
-This repository is continuously updated as I solve new problems and explore advanced DSA concepts.
+## 🎯 Problem-Solving Approach
+
+I follow a structured approach while solving problems:
+
+1. Understand the problem and identify edge cases.
+2. Develop a brute-force solution.
+3. Analyze time and space complexity.
+4. Identify optimization opportunities.
+5. Implement and test the optimized solution.
+
+## 🚀 Learning Objectives
+
+- Strengthen problem-solving and analytical thinking.
+- Build a strong foundation in Data Structures and Algorithms.
+- Improve time and space complexity analysis.
+- Develop efficient and optimized solutions.
+- Prepare for technical interviews and software engineering roles.
 
 ---
 
-<p align="center">
-  <i>Learning, solving, optimizing and improving — one problem at a time.</i>
-</p>
+⭐ This repository is a work in progress, reflecting my continuous effort to improve my problem-solving skills and become a better software engineer.
